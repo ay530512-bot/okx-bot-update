@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "version": "5.1.15",
-  "revision": 50115,
-  "commit": "fe643b4349c7efe8f1bdd4b6ef2e7c7b6f240041",
-  "bytes": 844337,
-  "sha256": "6532c119331f2064c476703844f9a560e965ffb3eaea9d85e4c25daa4647b0b7",
-  "notes": "시세 → 전체 USDT 선물 · 현재가(USDT)와 KST 09시 기준 등락률을 한 줄에 표시 · 상승과 하락의 부호 및 색상 복원"
+  "version": "5.1.16",
+  "revision": 50116,
+  "commit": "da106e623f6766a381d6b2cc6f49f1fe478ceaed",
+  "bytes": 855349,
+  "sha256": "6debddcf62cc0d14ca2cf05c42caa17fcf7ee8db2313cab18f9c0a237e9d467b",
+  "notes": "자동 포지션 1R 도달 시 본전 보호 · 본전 청산 후 5분봉 회복 및 15분봉 조건 재확인 · 최대 1회 재진입"
 }
