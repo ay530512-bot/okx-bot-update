@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "revision": 50123,
-  "version": "5.1.23",
-  "commit": "0790e70c6ec04c1f6009e5f43d8bcb7c35f42cea",
-  "bytes": 4061288,
-  "sha256": "2327ba0f23db169dc4431c93d4f011ff5d6d1a0e8fa4ec82cff26cf20e86c4ae",
-  "notes": "비슷한 차트 100쌍의 롱·숏 순손익 비교 · 신호별 모의 대조 및 검증 후 반영"
+  "revision": 50124,
+  "version": "5.1.24",
+  "commit": "244f333c4f2ee09202eca541f02a30d36a104c7a",
+  "bytes": 4062586,
+  "sha256": "c1d709d4c25f9d8654d5a6c23499f9a3c2ad1d1c03c70d6fad76d31b6d8f9899",
+  "notes": "기본 방향 실거래·모의 진입 승인 100쌍·15일 · 방향 보정 20일 · 추가 신호 모의 비교"
 }
