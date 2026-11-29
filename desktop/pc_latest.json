@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "revision": 50122,
-  "version": "5.1.22",
-  "commit": "03991f7ef3b3a6fd27935e6eeaba2679e23ad10f",
-  "bytes": 4056799,
-  "sha256": "f1ad0a5b6b9f841e451f5b13a373a354aa913de90a37f17e55124888775487f0",
-  "notes": "100쌍마다 누적 표본으로 방향 재학습 · 새 후보는 독립 모의 검증 후 적용 · 진행도 표시"
+  "revision": 50123,
+  "version": "5.1.23",
+  "commit": "0790e70c6ec04c1f6009e5f43d8bcb7c35f42cea",
+  "bytes": 4061288,
+  "sha256": "2327ba0f23db169dc4431c93d4f011ff5d6d1a0e8fa4ec82cff26cf20e86c4ae",
+  "notes": "비슷한 차트 100쌍의 롱·숏 순손익 비교 · 신호별 모의 대조 및 검증 후 반영"
 }
