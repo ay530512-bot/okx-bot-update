@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "revision": 50121,
-  "version": "5.1.21",
-  "commit": "b82b9949583ac3917b6b3f1d27ae434df0a4517f",
-  "bytes": 4053898,
-  "sha256": "1b5ca504de708e36dcef90fcee764abe1194e95c8393b7c066902cddc5405ae3",
-  "notes": "과거 80일 양방향 모의 · 통과한 기본 규칙의 신호 유지 · 검증된 세부조건만 방향 보정"
+  "revision": 50122,
+  "version": "5.1.22",
+  "commit": "03991f7ef3b3a6fd27935e6eeaba2679e23ad10f",
+  "bytes": 4056799,
+  "sha256": "f1ad0a5b6b9f841e451f5b13a373a354aa913de90a37f17e55124888775487f0",
+  "notes": "100쌍마다 누적 표본으로 방향 재학습 · 새 후보는 독립 모의 검증 후 적용 · 진행도 표시"
 }
