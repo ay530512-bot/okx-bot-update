@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "revision": 50119,
-  "version": "5.1.19",
-  "commit": "6382c15d9d7a684e229263ea30401f47c4734db3",
-  "bytes": 860872,
-  "sha256": "93a6d7306c3fc606802ffe1d9804932df0ba723c742a5337d54cd1a289d54c91",
-  "notes": "자동 진입 50% 즉시 · 나머지 최대 1시간 유리한 호가 대기 · 기존 진입 신호 유지"
+  "revision": 50120,
+  "version": "5.1.20",
+  "commit": "4cc5e32ba75817af48a7ebe5ef2bddd5a3515295",
+  "bytes": 3617835,
+  "sha256": "28b31daf447ed2f7c2350a4ac3f2ff11d2fcebe6df975ed316d2c90c8acb7f48",
+  "notes": "과거 20일·실시간 모의 표본 · 1시간·15분·5분 볼린저 복귀 및 규칙별 추세 시간봉 검증 · 개별 검증 통과 방향만 자동 진입"
 }
