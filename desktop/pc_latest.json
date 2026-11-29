@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "revision": 50120,
-  "version": "5.1.20",
-  "commit": "4cc5e32ba75817af48a7ebe5ef2bddd5a3515295",
-  "bytes": 3617835,
-  "sha256": "28b31daf447ed2f7c2350a4ac3f2ff11d2fcebe6df975ed316d2c90c8acb7f48",
-  "notes": "과거 20일·실시간 모의 표본 · 1시간·15분·5분 볼린저 복귀 및 규칙별 추세 시간봉 검증 · 개별 검증 통과 방향만 자동 진입"
+  "revision": 50121,
+  "version": "5.1.21",
+  "commit": "b82b9949583ac3917b6b3f1d27ae434df0a4517f",
+  "bytes": 4053898,
+  "sha256": "1b5ca504de708e36dcef90fcee764abe1194e95c8393b7c066902cddc5405ae3",
+  "notes": "과거 80일 양방향 모의 · 통과한 기본 규칙의 신호 유지 · 검증된 세부조건만 방향 보정"
 }
