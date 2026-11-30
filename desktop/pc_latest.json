@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "revision": 50126,
-  "version": "5.1.26",
-  "commit": "0bb560c58c054f98ad6b73125582268812cf36ac",
-  "bytes": 4066089,
-  "sha256": "42bb3a549bd03616facecce23bcc120e30aec19865c36c756309eebac126d730",
-  "notes": "같은 종목·기본 방향 확정 순손실 후 다음 승인 신호 반전"
+  "revision": 50127,
+  "version": "5.1.27",
+  "commit": "df52797385cf0d5c7baff89188509919c4ed88f7",
+  "bytes": 4071821,
+  "sha256": "aacaae43c09497e05b1bceee18cd305f7d3fec039f82d6c040068196801ded20",
+  "notes": "과거 방향 검증 399쌍 복원 및 이전 120일 세부조건 추가 수집"
 }
