@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "revision": 50125,
-  "version": "5.1.25",
-  "commit": "1b962e028dcbcc92f7430924a858e2226cc903c6",
-  "bytes": 4064892,
-  "sha256": "3a62798a2963b3407c79dc9bd266278c264b9d1ef603b798d605c37de4c99d04",
-  "notes": "승인 신호의 현재 방향과 유사 차트 방향을 가상 195 USDT 계좌 두 개에서 비교 · 거래비용 및 실현손익 반영"
+  "revision": 50126,
+  "version": "5.1.26",
+  "commit": "0bb560c58c054f98ad6b73125582268812cf36ac",
+  "bytes": 4066089,
+  "sha256": "42bb3a549bd03616facecce23bcc120e30aec19865c36c756309eebac126d730",
+  "notes": "같은 종목·기본 방향 확정 순손실 후 다음 승인 신호 반전"
 }
