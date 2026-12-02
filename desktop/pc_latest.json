@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "revision": 50128,
-  "version": "5.1.28",
-  "commit": "cc94e7da472405c23707cac7be02a25251884809",
-  "bytes": 4073820,
-  "sha256": "4e1695ed3678c563895e775689ef0e99fefcae0c9c2e9f4d083e3c6e5e9575d0",
-  "notes": "자동 10배·최대 3개, 횡보 복귀 ⅓·나머지 등록 신호 ⅔ 선진입. 홈에 OKX 전체 USDT 평가액과 빗썸 시세 원화 환산 표시."
+  "revision": 50129,
+  "version": "5.1.29",
+  "commit": "aa8a38475befa764c723d789eedba50e884fc655",
+  "bytes": 4073812,
+  "sha256": "96d7ff32a401082b8d539525d9de1757f52b1e30ad624d912676fbb21a2278a4",
+  "notes": "자동 10배 · 최대 2포지션. 3 USDT 유보 후 포지션당 운용금의 ½ 배정. 횡보 복귀 ⅓, 나머지 등록 신호 ⅔ 선진입."
 }
