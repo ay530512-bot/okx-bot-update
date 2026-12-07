@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "revision": 50129,
-  "version": "5.1.29",
-  "commit": "aa8a38475befa764c723d789eedba50e884fc655",
-  "bytes": 4073812,
-  "sha256": "96d7ff32a401082b8d539525d9de1757f52b1e30ad624d912676fbb21a2278a4",
-  "notes": "자동 10배 · 최대 2포지션. 3 USDT 유보 후 포지션당 운용금의 ½ 배정. 횡보 복귀 ⅓, 나머지 등록 신호 ⅔ 선진입."
+  "revision": 50143,
+  "version": "5.1.43",
+  "commit": "c874fa3484cbda8eb5ac40d5f779b0391cfbc1a4",
+  "bytes": 7600909,
+  "sha256": "07da78e0dc0fd5d8cada7f5b143ec7870640521e491a04d5d8ddfd40318a3d7d",
+  "notes": "AOT·TODD 전용 · 손실 후 반전 및 분할 추가 진입 복원 · 자동 10배 · 최대 2포지션 · 3 USDT 유보 · 원래 13분 진입창"
 }
