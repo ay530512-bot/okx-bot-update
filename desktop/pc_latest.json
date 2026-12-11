@@ -1,9 +1,9 @@
 {
   "format": 1,
   "version": "6.1",
-  "revision": 60118,
-  "bytes": 7625186,
-  "sha256": "421dcccaddf48ef8ef25ddca7af773f3dad335f3afab7af125384b8dc9a3b2b9",
-  "notes": "r60118 · 홈 진입 후보와 주문 검증을 건수 중심으로 간소화했습니다. AOT·TODD 세 패턴의 롱·숏 15분봉 예시를 추가했습니다.",
-  "commit": "5413ef1d84539c7d8358b9f026284d0fefb2b2ea"
+  "revision": 60119,
+  "bytes": 7628528,
+  "sha256": "0792d37a75de69b7ea0d1af768966d5b99307a894e914453d3b6ef73c76f8c49",
+  "notes": "r60119 · TODD 기본 승인에서 최고 수익일 이익 10% 인정. AOT 기준과 주문 비중은 유지합니다. 확정봉 조회와 표본 검사를 개선하고 최초 C안 고정 기간 대조를 추가했습니다. PC_C_BASELINE.bat에서 2026-10-12 00:00 ~ 2026-12-03 16:15 KST 모의 기록을 확인할 수 있습니다.",
+  "commit": "ee3cc039af6a38d3ff85aeb880a9efa74108bf3f"
 }
