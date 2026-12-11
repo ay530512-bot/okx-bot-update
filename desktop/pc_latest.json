@@ -1,9 +1,9 @@
 {
   "format": 1,
   "version": "6.1",
-  "revision": 60117,
-  "bytes": 7623322,
-  "sha256": "53aac69366971802487d11bb322aee22110f491d56b56764152353bfe3ac5ae5",
-  "notes": "r60117 · C안 기본 두 자리로 복원했습니다. 수동 사용분과 3 USDT를 제외한 운용금의 50%씩 자동 두 자리에 배정합니다. 인계받은 포지션은 기존 손절·익절·2차 진입 계획대로 관리합니다.",
-  "commit": "ee2ce193cbd9960df488a2db7f42d45807dad5fc"
+  "revision": 60118,
+  "bytes": 7625186,
+  "sha256": "421dcccaddf48ef8ef25ddca7af773f3dad335f3afab7af125384b8dc9a3b2b9",
+  "notes": "r60118 · 홈 진입 후보와 주문 검증을 건수 중심으로 간소화했습니다. AOT·TODD 세 패턴의 롱·숏 15분봉 예시를 추가했습니다.",
+  "commit": "5413ef1d84539c7d8358b9f026284d0fefb2b2ea"
 }
