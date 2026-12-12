@@ -1,7 +1,7 @@
 {
   "product": "Bitget_C",
-  "revision": 12000,
-  "version": "1.20",
-  "bytes": 332564,
-  "sha256": "5d040081727c717f99a6c3ed19fa28297f4f34f6e9a69f337406c1f1409523a0"
+  "revision": 12001,
+  "version": "1.20.1",
+  "bytes": 333538,
+  "sha256": "f80feba892c1117bc3f4d23d17251a22ccb4da5fa2c8b67af6fd1663f6898494"
 }
