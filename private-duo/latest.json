@@ -1,1 +1,7 @@
-{"product": "Private_Duo", "revision": 10400, "version": "1.4.0", "bytes": 63306, "sha256": "464d87cf41fe53f07f5c66bb49474589407fc3c4218ab25cdfd5ecc19fcdb964"}
+{
+  "product": "Private_Duo",
+  "revision": 10401,
+  "version": "1.4.1",
+  "bytes": 64695,
+  "sha256": "14954dd09b68052e54e2c5df0b9f3b15a307a83ff0e3cb98fe1b4aeba09ab3b2"
+}
