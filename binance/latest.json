@@ -1,7 +1,7 @@
 {
   "product": "Binance_C_PC",
-  "version": "1.4.0",
-  "bytes": 1308772,
-  "sha256": "5ecde28663e4c2373ddb55ca5e6241f612795dd0f880c81f18f597b1259e3ef3",
-  "url": "https://raw.githubusercontent.com/ay530512-bot/okx-bot-update/667508b47e03c46b24f68d6482a2964b956e76af/binance/Binance_C_1_4_0.zip"
+  "version": "1.4.1",
+  "bytes": 1444898,
+  "sha256": "ea78555a4b9f3abe6739a338f1e62c1bbf3d7de6d739bf3f122c319df10cf4cd",
+  "url": "https://raw.githubusercontent.com/ay530512-bot/okx-bot-update/22aba66f329a8f33db276fe441b6a5a7ef8eba85/binance/Binance_C_1_4_1.zip"
 }
