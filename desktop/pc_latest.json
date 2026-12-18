@@ -1,9 +1,9 @@
 {
-  "version": "7.4.1",
-  "revision": 60151,
-  "bytes": 8142904,
-  "sha256": "2723441b55a731519888276ea401a4a3af198572e0953490bfb3e426ca78b630",
+  "version": "7.4.2",
+  "revision": 60152,
+  "bytes": 8145692,
+  "sha256": "cdd5aaaa4282fe9ccc8d5002f8358c1df0eabe63014a2452bbae1230b010e32f",
   "format": 1,
-  "notes": "E1 보조 원장 확정봉 재조회 · 후보 및 정산 보류 분리 · 진입 단계 진단",
-  "commit": "999131f2112dfb39a14c82d6d7c6608f453330a4"
+  "notes": "E1 보조봉 누락 종목·시가 재확인, 진입 보류와 체결 구분, 진단 버전 표시 수정",
+  "commit": "ca20d3536cc91fa240161c220ee5a79a9dfd2fd4"
 }
