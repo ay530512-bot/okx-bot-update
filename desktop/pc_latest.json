@@ -1,9 +1,9 @@
 {
-  "version": "7.4.2",
-  "revision": 60152,
-  "bytes": 8145692,
-  "sha256": "cdd5aaaa4282fe9ccc8d5002f8358c1df0eabe63014a2452bbae1230b010e32f",
+  "version": "7.4.3",
+  "revision": 60153,
+  "bytes": 8139434,
+  "sha256": "9594e80a8584d66ffcd3157be3e8706836ad1ad9da5a57bacab47a8639bc6e53",
   "format": 1,
-  "notes": "E1 보조봉 누락 종목·시가 재확인, 진입 보류와 체결 구분, 진단 버전 표시 수정",
-  "commit": "ca20d3536cc91fa240161c220ee5a79a9dfd2fd4"
+  "notes": "E1 보조 진입 시 첫 체결 지연에 대응해 해당 1분봉 유효시간 내 시가 재조회 지속 · 중복 및 만료 차단 유지",
+  "commit": "f34547490bf1382e036dcad6c78ac10d5a6890b4"
 }
