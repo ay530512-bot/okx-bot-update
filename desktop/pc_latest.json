@@ -1,9 +1,9 @@
 {
-  "version": "7.4.4",
-  "revision": 60154,
-  "bytes": 8142010,
-  "sha256": "651fd46bc3d99072b5b7f79487d7b65884fe535e01bfedd7f50da5b92e8d2cb2",
+  "version": "7.4.5",
+  "revision": 60155,
+  "bytes": 8144140,
+  "sha256": "8d301eb775e865d2e6a5464d3547e98b3346fa50f8fad1bec7776fac491ba576",
   "format": 1,
-  "notes": "E1 주력·보완·보조·확대 시가 지연 재조회, 동시 후보 분리, 주력 확정봉·펀딩 재확인, 중복·만료 차단 유지",
-  "commit": "babc9d191da0719c8f059565ce8c9a2de51fdbd5"
+  "notes": "E1 주력·보완 1분 확정봉 누락 시 이력 교차 확인과 같은 분 재조회, 예비 심사·탈락 사유 기록. 진입 기준·주문 수량 유지",
+  "commit": "5fc5b77199e89cff61a80b80e78d8ed5c5681b70"
 }
