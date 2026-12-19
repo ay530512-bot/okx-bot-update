@@ -1,9 +1,1 @@
-{
-  "version": "7.4.8",
-  "revision": 60158,
-  "bytes": 8106072,
-  "sha256": "5fde10a5bacdb204d947f1d52ecea256e5c134ba671278193912d6f8bba20c01",
-  "format": 1,
-  "notes": "E1 종목 중복·당일 손익·2차 진입 시간·만료 시점 통일. 모의 호가·표시가 확인 및 체결 진단 추가. OKX 200일 1460건 재구성. 과거 원장 일부 시세 재검사, 실제 체결 차이 가능. 기존 배율·주문 수량 산식 유지",
-  "commit": "b66c5e139f3a6e29d63f02a75fadc9a6cdb8a498"
-}
+{"bytes": 8103909, "sha256": "9eceaee3aaad80ae18fc07340e54a886e3ce1fee6b1baff9faa7d661d8d3dcac", "version": "7.4.9", "revision": 60159, "format": 1, "commit": "dbf6b5fc7016c9a743053dde005cee72cfd662a8", "notes": "C안 E1 신규 호가 심사 0.375 ATR · 스프레드 0.075% · OKX 200일 표본 1467건. 모의 결과이며 실거래 수익 보장 없음."}
